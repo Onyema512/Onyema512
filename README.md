@@ -1,16 +1,93 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Anthony Onyema</h1>
 
-<!--
-**Onyema512/Onyema512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Frontend Engineer | React.js Developer | Building scalable, responsive web applications
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I'm a Frontend Engineer passionate about building modern web applications that solve real business problems.
+
+- 💻 Frontend Engineer specializing in React.js
+- 🌱 Continuously learning modern frontend technologies
+- ⚡ Strong foundation in JavaScript and REST APIs
+- 🔄 Experienced with Redux Toolkit and state management
+- 🤝 Enjoy building scalable and reusable UI components
+- 🧪 Background in Software Quality Assurance, bringing a quality-first mindset to development
+
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+
+### State Management
+
+- Redux Toolkit
+
+### API & Tools
+
+- REST APIs
+- Axios
+- Git
+- GitHub
+- Postman
+
+### Development
+
+- Responsive Design
+- Component Architecture
+- UI/UX Implementation
+- Debugging
+- Performance Optimization
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 Inventra — Smart Inventory Management System
+
+Inventory and expiry management platform for supermarkets featuring stock management, POS, expiry alerts, dashboards, and role-based authentication.
+
+🔗 https://github.com/Onyema512/INVENTRA_HACKATHON_PROJECT
+
+---
+
+### 🧺 PrimePress Laundry
+
+Laundry management system for handling customer bookings, orders, and administrative workflows.
+
+🔗 https://github.com/Onyema512/PrimePress-Laundry
+
+---
+
+### 🏦 Eflex Banking App
+
+Digital banking application featuring authentication, money transfers, transaction history, and dashboard analytics.
+
+🔗 https://github.com/Onyema512/Eflex_BankApp
+
+---
+
+## 📊 GitHub Stats
+
+> GitHub automatically displays your contribution graph below this profile.
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/anthony-onyema-dev
+- GitHub: https://github.com/Onyema512
+
+---
+
+⭐ Thanks for visiting my profile!
