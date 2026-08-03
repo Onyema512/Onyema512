@@ -1,4 +1,7 @@
 <h1 align="center">Hi 👋, I'm Anthony Onyema</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Frontend+Engineer;React.js+Developer;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
+</p>
 
 <h3 align="center">
 Frontend Engineer | React.js Developer | Building scalable, responsive web applications
@@ -20,6 +23,10 @@ I'm a Frontend Engineer passionate about building modern web applications that s
 ---
 
 ## 🚀 Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,vite,redux,git,github,vscode,postman,npm" />
+</p>
 
 ### Frontend
 
@@ -77,9 +84,15 @@ Digital banking application featuring authentication, money transfers, transacti
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-> GitHub automatically displays your contribution graph below this profile.
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Onyema512&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Onyema512&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
 
 ---
 
