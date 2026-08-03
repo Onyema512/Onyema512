@@ -60,14 +60,6 @@ A digital banking application supporting authentication, money transfers, accoun
 ## 📊 GitHub Statistics
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Onyema512&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Onyema512&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
 <img src="https://streak-stats.demolab.com?user=Onyema512&theme=github-dark&hide_border=true"/>
 </p>
 
@@ -80,7 +72,7 @@ A digital banking application supporting authentication, money transfers, accoun
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="aonyema512@gmail.com">
+<a href="mailto:aonyema512@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
