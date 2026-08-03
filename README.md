@@ -53,7 +53,7 @@ A responsive laundry management application that simplifies customer bookings, o
 
 A digital banking application supporting authentication, money transfers, account management, and transaction history.
 
-🔗 https://github.com/Onyema512/Eflex_BankApp
+🔗 https://github.com/Onyema512/eflex-banking-app
 
 ---
 
