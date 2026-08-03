@@ -1,24 +1,25 @@
 <h1 align="center">Hi 👋, I'm Anthony Onyema</h1>
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Frontend+Engineer;React.js+Developer;Building+Scalable+Web+Applications;Always+Learning+New+Technologies" />
 </p>
 
-<h3 align="center">
-Frontend Engineer | React.js Developer | Building scalable, responsive web applications
-</h3>
+<p align="center">
+Passionate about building scalable, responsive, and user-friendly web applications with React.js.
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Frontend Engineer passionate about building modern web applications that solve real business problems.
+I'm a Frontend Engineer with a background in Software Quality Assurance, allowing me to build applications with both great user experiences and a strong focus on quality.
 
 - 💻 Frontend Engineer specializing in React.js
 - 🌱 Continuously learning modern frontend technologies
-- ⚡ Strong foundation in JavaScript and REST APIs
-- 🔄 Experienced with Redux Toolkit and state management
-- 🤝 Enjoy building scalable and reusable UI components
-- 🧪 Background in Software Quality Assurance, bringing a quality-first mindset to development
+- 🔄 Experienced with Redux Toolkit, REST APIs, and Axios
+- 🎯 Passionate about clean UI, reusable components, and scalable architecture
+- 🧪 Quality-first mindset from Software QA experience
+- 🤝 Open to Frontend Engineering opportunities and collaborations
 
 ---
 
@@ -28,49 +29,21 @@ I'm a Frontend Engineer passionate about building modern web applications that s
 <img src="https://skillicons.dev/icons?i=react,js,html,css,vite,redux,git,github,vscode,postman,npm" />
 </p>
 
-### Frontend
-
-- React.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-- Vite
-
-### State Management
-
-- Redux Toolkit
-
-### API & Tools
-
-- REST APIs
-- Axios
-- Git
-- GitHub
-- Postman
-
-### Development
-
-- Responsive Design
-- Component Architecture
-- UI/UX Implementation
-- Debugging
-- Performance Optimization
-
 ---
 
 ## 📌 Featured Projects
 
-### 🛒 Inventra — Smart Inventory Management System
+### 🛒 Inventra – Smart Inventory Management System
 
-Inventory and expiry management platform for supermarkets featuring stock management, POS, expiry alerts, dashboards, and role-based authentication.
+A modern inventory management platform featuring inventory tracking, POS, expiry management, analytics dashboards, and role-based authentication.
 
-🔗 https://github.com/Onyema512/INVENTRA_HACKATHON_PROJECT
+🔗 https://github.com/Onyema512/inventra
 
 ---
 
-### 🧺 PrimePress Laundry
+### 🧺 PrimePress Laundry Management System
 
-Laundry management system for handling customer bookings, orders, and administrative workflows.
+A responsive laundry management application that simplifies customer bookings, order tracking, and administrative workflows.
 
 🔗 https://github.com/Onyema512/PrimePress-Laundry
 
@@ -78,7 +51,7 @@ Laundry management system for handling customer bookings, orders, and administra
 
 ### 🏦 Eflex Banking App
 
-Digital banking application featuring authentication, money transfers, transaction history, and dashboard analytics.
+A digital banking application supporting authentication, money transfers, account management, and transaction history.
 
 🔗 https://github.com/Onyema512/Eflex_BankApp
 
@@ -94,13 +67,24 @@ Digital banking application featuring authentication, money transfers, transacti
 
 </p>
 
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/anthony-onyema-dev
-- GitHub: https://github.com/Onyema512
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Onyema512&theme=github-dark&hide_border=true"/>
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🤝 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/anthony-onyema-dev">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="aonyema512@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
